@@ -12,19 +12,19 @@ from flask import Blueprint, render_template
 
 legal_bp = Blueprint("legal", __name__)
 
-LAST_UPDATED = "27 December 2026"
+LAST_UPDATED = "3 January 2027"
 
 COMPANY = {
     "product": "Piko",
     "legal_name": "pikoim",
     "address": "B-Block, MBR Enclave, Dwarka Sector-23, Delhi, 110077",
     "email": "pranjal@piko.im",
-    "phone": "",
+    "phone": "+91 7626901529",
     "hours": "Monday to Friday, 10:00 to 18:00 IST",
     "grievance_name": "Pranjal",
     "grievance_role": "Grievance Officer",
     "grievance_email": "pranjal@piko.im",
-    "grievance_phone": "",
+    "grievance_phone": "+91 7626901529",
     "city": "Delhi",
     "gst": "Piko is not registered for GST, so GST is not charged on any payment",
 }
